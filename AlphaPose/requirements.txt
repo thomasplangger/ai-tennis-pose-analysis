@@ -1,0 +1,12 @@
+torch==2.1.0
+torchvision==0.16.0
+visdom
+nibabel
+pandas
+tqdm
+matplotlib
+opencv-python
+python-magic
+numpy==1.23.0
+tensorflow==2.13.0
+super-gradients
